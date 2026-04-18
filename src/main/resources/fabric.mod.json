@@ -1,0 +1,25 @@
+{
+	"schemaVersion": 1,
+	"id": "monitorplatform",
+	"version": "${version}",
+	"name": "Monitor Platform",
+	"description": "Real-time player monitoring panel for OP players",
+	"authors": ["chuzhen"],
+	"contact": {},
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.chuzhen.monitorplatform.MonitorPlatform"
+		],
+		"client": [
+			"com.chuzhen.monitorplatform.client.MonitorClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.16.0",
+		"minecraft": "1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
